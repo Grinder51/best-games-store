@@ -1,0 +1,82 @@
+.section-game, .section-game * {
+  all: revert;
+  box-sizing: border-box;
+}
+
+.section-game {
+  margin: 40px;
+
+  font-size: 12px;
+
+  /* border: 1px solid dimgray; */
+}
+
+.game-info {
+  display: flex;
+}
+
+.game-photo {
+  width: 400px;
+
+  /* border: 1px solid dimgray; */
+}
+
+.game-title {
+  margin-top: 15px;
+
+  font-size: 24px;
+
+  /* border: 1px solid dimgray; */
+}
+
+.game-btn {
+  margin-top: 20px;
+  padding: 10px 30px;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  border-radius: 5px;
+
+  background-color: whitesmoke;
+
+  cursor: pointer;
+}
+
+.game-btn-link {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 30px;
+	
+  text-align: center;
+  font-size: 16px;
+	text-decoration: none;
+  font-weight: bold;
+  color: black;
+
+  border: 2px outset dimgray;
+	border-radius: 5px;
+
+	background-color: whitesmoke;
+}
+
+.param-price {
+  margin: 30px 0px;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  /* border: 1px solid dimgray; */
+}
+
+.param {
+  margin: 10px 0px;
+
+  /* border: 1px solid dimgray; */
+}
+
+.game-description {
+  margin: 0px 100px 10px 10px;
+
+  /* border: 1px solid dimgray; */
+}

@@ -1,0 +1,19 @@
+[
+  {
+    "id": "activity-lifestyle",
+    "title": "Активити Лайфстайл (Activity Lifestyle)",
+    "description": "Культовая игра для весёлых компаний, где нужно объяснять слова с помощью рисунков, пантомимы и устных описаний. Смех, азарт и неожиданные интерпретации гарантированы! Более 400 карточек с заданиями разного уровня сложности позволяют подобрать режим под любую компанию от 3 до 16 человек.",
+    "categories": ["вечериночные", "семейные"],
+    "price": 2290,
+    "age_min": 8,
+    "players_min": 3,
+    "players_max": 16,
+    "time_min": 45,
+    "time_max": 90,
+    "difficulty": 1,
+    "language": "rus",
+    "dimensions": [300, 300, 70],
+    "weight": 1.20,
+    "photo_path": "src/assets/pictures/activity-lifestyle.webp"
+  }
+]

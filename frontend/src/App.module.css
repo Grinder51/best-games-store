@@ -1,0 +1,184 @@
+* {
+  box-sizing: border-box;
+	padding: 0;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.title-row, .nav-bar {
+  display: flex;
+  align-items: center;  /* выравнивание по вертикали */
+  padding: 10px;		    /* немного воздуха по краям */
+  gap: 10px;            /* отступы между блоками */
+	
+  font-size: 16px;
+
+  /*border: 1px solid black;*/
+}
+
+.title-row {
+	padding-top: 5px;
+	padding-bottom: 5px;
+}
+
+
+
+.nav-bar {
+	background-color: cornsilk;
+}
+
+.brand {
+  display: flex;
+  align-items: center; 	/* выравнивание по вертикали */
+  gap: 5px;
+}
+
+.logo {
+  width: 40px;
+	
+	/*border: 1px solid black;*/
+}
+
+.title {
+	font-family: verdana;
+	font-size: 22px;
+	font-weight: bold;
+	
+	/*border: 1px solid black;*/
+}
+
+.essence {
+	flex: 1;                 /* растянуться на свободное место */
+	
+	text-align: center;      /* текст по центру этой области */
+  font-family: arial black;
+	font-size: 18px;
+	
+	/*border: 1px solid black;*/
+}
+
+.phone {
+	font-size: 14px;
+	white-space: nowrap;      /* телефон не переносится на новую строку */
+	
+	/*border: 1px solid black;*/
+}
+
+
+
+.link {
+  padding: 5px;
+	
+	text-decoration: none;
+	
+	/*border: 1px solid black;*/
+  border: none;
+	border-radius: 5px;
+}
+
+.link:hover {
+	color: gainsboro;
+}
+
+.link-main {
+	display: inline-block; /* Позволяет ссылкам принимать размеры */
+  min-width: 100px;
+	
+	text-align: center;      /* текст по центру этой области */
+	color: white;
+	
+	background-color: darkred;
+}
+
+.link-user {
+	padding: 3px 8px;
+	
+	font-size: 14px;
+	color: white;
+
+	background-color: forestgreen;
+}
+
+.menu-container {
+  position: relative;
+}
+
+.menu-btn {
+  cursor: pointer;
+}
+
+.dropdown-menu {
+	position: absolute;
+  width: 100%;
+
+  list-style: none;
+
+  background-color: forestgreen;
+
+	border: 1px solid lightgray;
+	border-radius: 5px;
+
+  overflow: hidden;
+}
+
+.menuItem {
+  display: block;
+  width: 100%;
+  padding: 5px 8px;
+
+  text-align: center;
+	font-size: 12px;
+	text-decoration: none;
+  color: white;
+
+  border: none;
+	/* border: 1px solid black; */
+
+  background-color: transparent;  /* прозрачный фон */
+  
+  cursor: pointer;
+}
+
+.menuItem:hover {
+  color: darkgreen;
+  background-color: palegreen;
+}
+
+.middleItem {
+	border-top: 1px solid lightgray;
+	border-bottom: 1px solid lightgray;
+}
+
+
+.greeting {
+	flex: 1;                 /* растянуться на свободное место */
+	
+	text-align: center;      /* текст по центру этой области */
+	font-size: 14px;
+	font-style: italic;
+	font-weight: bold;
+	color: green;
+	
+	/*border: 1px solid black;*/
+}
+
+.quantity {
+  display: inline-block;
+  min-width: 25px;
+	margin-left: 5px;
+	padding-left: 8px;
+
+  text-align: center;
+	
+	border-left: 1px solid cornsilk;
+}
+
+.footer {
+  padding: 10px;
+
+	text-align: center;
+	font-size: 14px;
+  color: white;
+
+  background-color: black;
+}

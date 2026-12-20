@@ -1,0 +1,183 @@
+main, main * {
+  all: revert;
+  box-sizing: border-box;
+}
+
+main {
+  min-height: 100vh;  /* чтобы при отсутствии результатов поиска футер не приклеивался к панелям */
+}
+
+/* Панель поиска и сортировки */
+.panel-search-sort {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 50px;
+  margin: 5px 10px;
+}
+
+.panel-search {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  flex: 1 1 auto;
+  min-width: 0;
+
+  padding: 10px;
+  border: 1px solid dimgray;
+  border-radius: 5px;
+  background-color: antiquewhite;
+}
+
+.caption {  
+  padding-right: 10px;
+
+	font-size: 14px;
+}
+
+.field-search {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding-left: 3px;
+}
+
+.btn-search {
+  margin-left: 10px;
+  padding: 0px 5px;
+}
+
+
+.selector-rule {
+  display: flex;
+  align-items: center;
+}
+
+#ruleList {
+  height: 25px;
+}
+
+
+
+
+.panel-filter-category {
+  padding: 5px 0px 0px 5px;
+
+	font-size: 12px;
+  text-align: center;
+
+	background-color: azure;
+}
+
+/* Плашка категории */
+.chip-category {
+  margin-bottom: 5px;
+  margin-right: 5px;
+  padding: 1px 5px;
+
+	background-color: rgb(255, 236, 208);
+
+	border: 1px solid dimgray;
+	border-radius: 5px;
+}
+
+.chip-pressed {
+  color: white;
+  background-color: rgb(185, 116, 12);
+}
+
+
+
+
+.panel-filter-params {
+  padding: 10px;		    /* немного воздуха по краям */
+	
+  text-align: center;
+  font-size: 16px;
+
+	background-color: gainsboro;
+}
+
+
+.flex-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px;
+  justify-content: center;
+
+	background-color: aliceblue;
+}
+
+.card {
+	display: flex;
+	flex-direction: column;
+	flex-basis: 160px;
+  /* gap: 5px; */
+
+	padding: 3px;
+  align-items: center;
+
+	border: 1px solid darkgray;
+	border-radius: 3px;
+
+	background-color: white;
+}
+
+.card-img {
+  width: 160px;
+	
+	/* border: 1px solid black; */
+}
+
+.card-title {
+	flex: 1;                 /* растянуться на свободное место */
+  margin: 0px 5px;
+
+	text-align: center;
+	font-size: 14px;
+
+	/* border: 1px solid black; */
+}
+
+.card-link {
+  text-decoration: none; /* убирает подчеркивание */
+  color: inherit;        /* наследует цвет текста от родителя вместо синего/фиолетового */
+}
+
+.card-price {
+	margin: 10px 0px;
+
+	font-size: 22px;
+	font-weight: bold;
+
+	/* border: 1px solid black; */
+}
+
+.card-btn {
+  height: 22px;
+  margin: 0;
+	margin-bottom: 5px;
+
+  cursor: pointer;
+}
+
+.card-btn-link {
+  display: inline-flex;
+  width: 80px;
+  height: 22px;
+  margin: 0 auto;
+	margin-bottom: 5px;
+  justify-content: center;
+  align-items: center;
+	
+  text-align: center;
+  font-size: 12px;
+	text-decoration: none;
+  color: black;
+
+  border: 1px solid dimgray;
+	border-radius: 2px;
+
+	background-color: whitesmoke;
+}

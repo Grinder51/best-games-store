@@ -1,0 +1,75 @@
+.section-contacts, .section-contacts * {
+  all: revert;
+  box-sizing: border-box;
+}
+
+.section-contacts {
+  font-family: sans-serif;
+  font-size: 12px;
+  padding: 40px 16px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.title-contacts {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+h2 {
+  font-size: 20px;
+  line-height: 26px;
+  margin: 40px 0 12px;
+  color: #111418;
+}
+
+h2:first-child {
+  margin-top: 0;
+}
+
+p {
+  margin: 0 0 12px;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.requisites {
+  border: 1px solid #f1e2d2;
+  border-radius: 5px;
+}
+
+.row {
+  display: flex;
+  gap: 16px;
+  padding: 10px 16px;
+  
+  line-height: 1.5;
+
+  border-bottom: 1px solid #f7ecdf;
+}
+
+.row.first {
+  background: #ffe9d2;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.label {
+  width: 220px;
+  flex-shrink: 0;
+  font-weight: bold;
+  color: #4b5563;
+}
+
+.location-img {
+  width: 600px;
+  border: 1px solid #f1e2d2;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.card-btn {
+  padding: 1px 5px;
+}
